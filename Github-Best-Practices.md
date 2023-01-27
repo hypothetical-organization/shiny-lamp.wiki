@@ -1,4 +1,4 @@
-# List of Common Commands & Options:
+# List of Common Commands & Options
 
 
 
