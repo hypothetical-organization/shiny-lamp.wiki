@@ -2,7 +2,7 @@
 
 [Github Best Practices](https://github.com/hypothetical-organization/shiny-lamp/wiki/Github-Best-Practices) \
 [Unity Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unity-Resources) \
-[Unreal Engine Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unreal-Resources)
+[Unreal Engine Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unreal-Resources) \
 [AWS Server Setup](https://github.com/hypothetical-organization/shiny-lamp/wiki/AWS-Server-Setup) \
 [Networking Libraries](https://github.com/hypothetical-organization/shiny-lamp/wiki/Networking-Libraries) \
 page 2 \
@@ -11,7 +11,10 @@ page 3 \
 
 # Art Resources
 
-page 1
+3D Modeling \
+Rigging & Animation \
+Textures & Materials \
+UI Design \
 
 
 # Game Resources
