@@ -1,6 +1,5 @@
-# Step-by-Step Tutorials
+# Game Resources
 
-# Art Resources
 
 * 3D Modeling \
 * Rigging & Animation \
@@ -15,6 +14,3 @@
 * [Unreal Engine Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unreal-Resources)
 * [AWS Server Setup](https://github.com/hypothetical-organization/shiny-lamp/wiki/AWS-Server-Setup)
 * [Networking Libraries](https://github.com/hypothetical-organization/shiny-lamp/wiki/Networking-Libraries)
-
-
-# Game Resources
