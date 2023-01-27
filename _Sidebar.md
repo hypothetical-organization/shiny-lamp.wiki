@@ -6,10 +6,10 @@
 
 # Art Resources
 
-* 3D Modeling \
-* Rigging & Animation \
-* Textures & Materials \
-* UI Design \
+* 3D Modeling
+* Rigging & Animation
+* Textures & Materials
+* UI Design
 * Procedural Generation 
 
 # Programming Resources
