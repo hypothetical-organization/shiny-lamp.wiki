@@ -1,10 +1,10 @@
 # Programming Resources
 
-* [Github Best Practices](https://github.com/hypothetical-organization/shiny-lamp/wiki/Github-Best-Practices) \
-* [Unity Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unity-Resources) \
-* [Unreal Engine Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unreal-Resources) \
-* [AWS Server Setup](https://github.com/hypothetical-organization/shiny-lamp/wiki/AWS-Server-Setup) \
-* [Networking Libraries](https://github.com/hypothetical-organization/shiny-lamp/wiki/Networking-Libraries) 
+* **[Github Best Practices](https://github.com/hypothetical-organization/shiny-lamp/wiki/Github-Best-Practices**
+*** [Unity Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unity-Resources**
+*** [Unreal Engine Resources](https://github.com/hypothetical-organization/shiny-lamp/wiki/Unreal-Resources)**
+*** [AWS Server Setup](https://github.com/hypothetical-organization/shiny-lamp/wiki/AWS-Server-Setup)**
+*** [Networking Libraries](https://github.com/hypothetical-organization/shiny-lamp/wiki/Networking-Libraries) **
 
 
 # Art Resources
