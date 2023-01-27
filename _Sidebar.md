@@ -15,6 +15,7 @@ page 3 \
 Rigging & Animation \
 Textures & Materials \
 UI Design \
+Procedural Generation \
 
 
 # Game Resources
