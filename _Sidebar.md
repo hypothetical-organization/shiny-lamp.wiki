@@ -1,5 +1,10 @@
 # Game Resources
 
+* Fighting Games
+* First Person Shooters
+* 2D Story Games
+
+# Art Resources
 
 * 3D Modeling \
 * Rigging & Animation \
