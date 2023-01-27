@@ -18,5 +18,3 @@
 
 
 # Game Resources
-
-# Step-by-Step Tutorials
